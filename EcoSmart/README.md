@@ -45,3 +45,6 @@
 - The category is selected manually by the user. Describe it as an AI-ready waste management prototype, not as a working AI classifier.
 - For a real public deployment, add CSRF protection, rate limiting, stronger validation, secure production configuration, HTTPS, audit logs, privacy policy and moderation.
 - The admin role should only be granted to trusted project administrators.
+
+## path copy in project 
+C:\xampp\htdocs
